@@ -72,8 +72,7 @@ Input → Masking → GRU → Dropout → Dense → Output
 | **Dense** | Final binary classification (2PRL vs. 4PRL) |
 
 ## 📊 Evaluation
-Confusion Matrices: Provides a clear visual breakdown of classification accuracy, showing precisely how well the model distinguishes between 2PRL and 4PRL agents and identifying any systematic biases.
-
+**Confusion Matrices**: Provides a visual breakdown of classification accuracy between 2PRL and 4PRL.
 ## ✍️ Author
 
 **Ijin Yu**  
