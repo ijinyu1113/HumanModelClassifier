@@ -32,16 +32,15 @@ Run the simulation scripts (not included in this repo) to generate CSV files for
 
 ### 2. Google Drive Integration
 Upload the generated files to your Google Drive in the following structure:
-```text
-My Drive/
-└── RL_Project/
-    └── data/
-        ├── 2PRL_sim_data.csv
-        └── 4PRL_sim_data.csv
----
+
+> My Drive/
+> └── RL_Project/
+>     └── data/
+>         ├── 2PRL_sim_data.csv
+>         └── 4PRL_sim_data.csv
 
 ### Dependencies
-```bash
+```
 pip install tensorflow shap scikit-learn pandas numpy seaborn matplotlib
 ---
 
